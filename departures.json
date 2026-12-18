@@ -1,0 +1,92 @@
+{
+ "fetchedAt": "2026-12-18T22:58:35Z",
+ "source": "Rail Data Marketplace (Darwin LDBWS)",
+ "boards": {
+  "HIB-LBG": {
+   "from": "HIB",
+   "to": "LBG",
+   "ok": true,
+   "generatedAt": "2026-12-18T22:58:35.6627073+00:00",
+   "messages": [],
+   "trains": [
+    {
+     "std": "23:09",
+     "etd": "23:11",
+     "platform": "1",
+     "dest": "London Charing Cross",
+     "coaches": 8,
+     "cancelled": false,
+     "reason": null,
+     "arr": "23:53",
+     "eta": "On time"
+    }
+   ]
+  },
+  "LBG-HIB": {
+   "from": "LBG",
+   "to": "HIB",
+   "ok": true,
+   "generatedAt": "2026-12-18T22:58:35.9814016+00:00",
+   "messages": [
+    "A reduced Thameslink service is in operation between London Bridge and Rainham (Kent). Latest information can be found in the Disruptions area of the National Rail website ."
+   ],
+   "trains": [
+    {
+     "std": "22:54",
+     "etd": "23:09",
+     "platform": "7",
+     "dest": "Hastings",
+     "coaches": 8,
+     "cancelled": false,
+     "reason": "This service has been delayed by a speed restriction over defective track",
+     "arr": "23:35",
+     "eta": "23:47"
+    },
+    {
+     "std": "23:06",
+     "etd": "On time",
+     "platform": "7",
+     "dest": "Tunbridge Wells",
+     "coaches": 8,
+     "cancelled": false,
+     "reason": null,
+     "arr": "23:49",
+     "eta": "On time"
+    },
+    {
+     "std": "23:24",
+     "etd": "On time",
+     "platform": "6",
+     "dest": "Tunbridge Wells",
+     "coaches": 8,
+     "cancelled": false,
+     "reason": null,
+     "arr": "00:08",
+     "eta": "On time"
+    },
+    {
+     "std": "23:54",
+     "etd": "On time",
+     "platform": "7",
+     "dest": "Hastings",
+     "coaches": 8,
+     "cancelled": false,
+     "reason": null,
+     "arr": "00:34",
+     "eta": "On time"
+    },
+    {
+     "std": "00:24",
+     "etd": "On time",
+     "platform": "6",
+     "dest": "Tunbridge Wells",
+     "coaches": 8,
+     "cancelled": false,
+     "reason": null,
+     "arr": "01:22",
+     "eta": "On time"
+    }
+   ]
+  }
+ }
+}
