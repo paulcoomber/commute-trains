@@ -1,0 +1,27 @@
+{
+ "fetchedAt": "2026-12-25T20:23:46Z",
+ "source": "Rail Data Marketplace (Darwin LDBWS)",
+ "boards": {
+  "HIB-LBG": {
+   "from": "HIB",
+   "to": "LBG",
+   "ok": true,
+   "generatedAt": "2026-12-25T20:23:46.4169858+00:00",
+   "messages": [
+    "Services are suspended for Christmas and will resume on Sunday 27 December",
+    "There is no service across the National Rail network today, Friday 25 December. For more information about when services resume please check the Christmas and New Year Travel Summary on the National Rail website ."
+   ],
+   "trains": []
+  },
+  "LBG-HIB": {
+   "from": "LBG",
+   "to": "HIB",
+   "ok": true,
+   "generatedAt": "2026-12-25T20:23:46.7314178+00:00",
+   "messages": [
+    "There is no service across the National Rail network today, Friday 25 December. For more information about when services resume please check the Christmas and New Year Travel Summary on the National Rail website ."
+   ],
+   "trains": []
+  }
+ }
+}
