@@ -1,0 +1,22 @@
+{
+ "fetchedAt": "2027-01-01T21:34:22Z",
+ "source": "Rail Data Marketplace (Darwin LDBWS)",
+ "boards": {
+  "HIB-LBG": {
+   "from": "HIB",
+   "to": "LBG",
+   "ok": true,
+   "generatedAt": "2027-01-01T21:34:23.0139933+00:00",
+   "messages": [],
+   "trains": []
+  },
+  "LBG-HIB": {
+   "from": "LBG",
+   "to": "HIB",
+   "ok": true,
+   "generatedAt": "2027-01-01T21:34:23.3632899+00:00",
+   "messages": [],
+   "trains": []
+  }
+ }
+}
